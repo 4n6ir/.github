@@ -16,17 +16,6 @@ We don't fork repositories or take shortcuts. We build the layers that elevate o
 
 ---
 
-### 🌟 Featured Project
-
-**👁️ Open-Source Intelligence (OSINT) Monitoring**
-
-Our flagship initiative simplifies complex threat intelligence and monitoring tools for immediate consumer use. 
-
-*   🚀 **Deploy Your Own:** Grab the code from our repositories and host it yourself.
-*   🌐 **Public Instance:** Don't want to self-host? Use our free, ready-to-go public version supported entirely by community sponsorships.
-
----
-
 <p align="center">
   Built with 💙 by 4n6ir and the Global Open-Source Community.
 </p>
